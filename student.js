@@ -1,0 +1,1 @@
+fetch('/api/student/summary').then(r=>r.json()).then(j=>{document.getElementById('whoami').textContent='אתה מחובר כ-'+j.username;document.getElementById('mosaics').textContent=j.mosaics;});
